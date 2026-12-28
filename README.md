@@ -6,6 +6,10 @@ automatically.
 
 ![CI](../../actions/workflows/ci.yml/badge.svg)
 
+![Demo](docs/demo.gif)
+
+*Demo of the project running. Full-quality video: [docs/demo.mp4](docs/demo.mp4)*
+
 ## Run it
 
 ```bash
